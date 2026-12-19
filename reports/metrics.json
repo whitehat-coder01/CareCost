@@ -1,0 +1,48 @@
+{
+  "holdout_rmse": 48.64375233391466,
+  "holdout_mae": 21.637035729513403,
+  "holdout_r2": 0.6870089010022813,
+  "holdout_auc": 0.7406338778409091,
+  "holdout_gini": 0.4812677556818181,
+  "holdout_score": 58.41383283420497,
+  "oof_score": 59.305930983627576,
+  "threshold": 0.10802111371298101,
+  "oof_target_recall": 0.7075718015665796,
+  "holdout_accuracy": 0.7075,
+  "holdout_precision": 0.23255813953488372,
+  "holdout_recall": 0.625,
+  "holdout_f1": 0.3389830508474576,
+  "holdout_brier": 0.09515237891086147,
+  "selection": {
+    "reg": {
+      "names": [
+        "ElasticNet log + smear",
+        "Lasso log + smear"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "oof_score": 0.6943162374556683,
+      "holdout_score": 0.6870089010022813,
+      "cv_mean": 0.6777284449347223,
+      "cv_std": 0.1150041535013022
+    },
+    "clf": {
+      "names": [
+        "XGBoost early stop",
+        "Logistic engineered",
+        "Plain logistic baseline"
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "oof_score": 0.7459011911084417,
+      "holdout_score": 0.7406338778409091,
+      "cv_mean": 0.7460114728701914,
+      "cv_std": 0.020178430641711608
+    }
+  }
+}

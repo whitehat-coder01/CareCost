@@ -1,0 +1,28 @@
+task,model,parameters,CV mean,CV std
+reg,Gamma GLM,{'model__alpha': 0.005},0.6620737810404765,0.10011571624281888
+reg,Gamma GLM,{'model__alpha': 0.05},0.667491146642384,0.1105483091328394
+reg,Gamma GLM,{'model__alpha': 0.2},0.6683765454347113,0.1197700598813337
+reg,Decision tree,{'model__max_depth': 3},0.44970266915118734,0.11201721013172113
+reg,Decision tree,{'model__max_depth': 5},0.48260968689774764,0.10472968273741143
+reg,Decision tree,{'model__max_depth': 7},0.49496456772679787,0.10601196744287793
+reg,Decision tree,{'model__max_depth': None},0.49404624591588675,0.11249098465629366
+clf,Decision tree,{'model__max_depth': 3},0.6661223363527673,0.028610319725192103
+clf,Decision tree,{'model__max_depth': 5},0.6656140909052592,0.022726667520325747
+clf,Decision tree,{'model__max_depth': 7},0.6440493011080013,0.019013283544042633
+clf,Decision tree,{'model__max_depth': None},0.6394186834299418,0.013589432594851392
+reg,AdaBoost,"{'model__learning_rate': 0.05, 'model__n_estimators': 30}",0.3980695101872442,0.1274343969889588
+reg,AdaBoost,"{'model__learning_rate': 0.05, 'model__n_estimators': 80}",0.3301939237159275,0.13523819206408394
+reg,AdaBoost,"{'model__learning_rate': 0.3, 'model__n_estimators': 30}",0.22842696071786017,0.1531937141436568
+reg,AdaBoost,"{'model__learning_rate': 0.3, 'model__n_estimators': 80}",0.13952227628723585,0.13159731025214128
+reg,XGBoost early stop,"{'learning_rate': 0.05, 'max_depth': 2}",0.6178154370216267,0.1242704776292205
+reg,XGBoost early stop,"{'learning_rate': 0.05, 'max_depth': 3}",0.625671322493632,0.121548460499042
+reg,XGBoost early stop,"{'learning_rate': 0.1, 'max_depth': 2}",0.6191921795655313,0.12710625243636897
+reg,XGBoost early stop,"{'learning_rate': 0.1, 'max_depth': 3}",0.6158494782705054,0.12445560448867779
+clf,AdaBoost,"{'model__learning_rate': 0.05, 'model__n_estimators': 30}",0.6970458221490524,0.019218106840861622
+clf,AdaBoost,"{'model__learning_rate': 0.05, 'model__n_estimators': 80}",0.7320896273260254,0.015624485024980343
+clf,AdaBoost,"{'model__learning_rate': 0.3, 'model__n_estimators': 30}",0.7273489498045026,0.02158297556318385
+clf,AdaBoost,"{'model__learning_rate': 0.3, 'model__n_estimators': 80}",0.7248631628057332,0.022399949479042527
+clf,XGBoost early stop,"{'learning_rate': 0.05, 'max_depth': 2}",0.7402700439558929,0.017009273647378496
+clf,XGBoost early stop,"{'learning_rate': 0.05, 'max_depth': 3}",0.7413585167672488,0.013412267550007899
+clf,XGBoost early stop,"{'learning_rate': 0.1, 'max_depth': 2}",0.7358607189295701,0.019685159483699487
+clf,XGBoost early stop,"{'learning_rate': 0.1, 'max_depth': 3}",0.7346327462895241,0.016752825630694797
